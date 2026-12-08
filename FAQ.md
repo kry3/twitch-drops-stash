@@ -28,12 +28,9 @@ MIT. Здесь ответы на то, что спрашивают чаще в�
 загрузки занимает канал. Это единственный момент, когда приложение действительно забирает
 скорость.
 
-## Почему не растут баллы канала
+## Растут ли баллы канала
 
-Потому что Twitch начисляет баллы за просмотр только настоящему плееру. Приложение
-отправляет событие «просмотрел минуту», Twitch его принимает (ответ 204) и баллы не
-начисляет — это проверено измерением: 373 принятых минуты подряд, баланс не изменился.
-Бонусы (кнопка «Забрать» в чате) забирать можно, но это экспериментальная часть.
+С версии 1.1 — да. Приложение отправляет Twitch то же событие о просмотренной минуте, что и страница канала, поэтому баллы начисляются: за суточный прогон баланс вырос с 7130 до 13690. Плеер и видео для этого не нужны. Бонусы (кнопка «Забрать» в чате) забирать можно, но это экспериментальная часть.
 
 ## Шкала стоит, награда не идёт
 
@@ -165,9 +162,7 @@ is downloaded again.
 "I am watching". A few megabytes a day. The app measures it: the first-run introduction shows
 the figure for the current session.
 
-**Why do channel points not grow?** Twitch credits watch points only to a real player. The app
-sends the "watched a minute" event, Twitch accepts it (204) and credits nothing — measured:
-373 accepted minutes, no change in the balance. Claiming bonuses stays experimental.
+**Do channel points grow?** Since 1.1 they do. The app sends Twitch the same watched-minute event the channel page sends, so points are credited: over a 24-hour run the balance grew from 7130 to 13690. Neither a player nor video is needed. Claiming bonuses stays experimental.
 
 **The bar is stuck.** Since 0.7.0 Beta 10 the status line says when Twitch last answered, and
 after 15 minutes of silence a note with Reconnect appears. After ten minutes without a

@@ -5,15 +5,15 @@
 <h1 align="center">Twitch Drops Stash</h1>
 
 <p align="center">
-  <strong>Windows x64 · 1.0.3 · Stable</strong><br>
+  <strong>Windows x64 · 1.1.0 · Stable</strong><br>
   <a href="#возможности">Русский</a> · <a href="#english">English</a>
 </p>
 
 Приложение для Windows, которое находит кампании Twitch Drops, отслеживает прогресс и автоматически забирает доступные награды. Обновления приходят прямо из GitHub Releases: приложение само проверяет новый выпуск, сверяет контрольную сумму, заменяет себя и откатывается, если новая сборка не запустилась.
 
-**[Скачать 1.0.3 для Windows x64](https://github.com/kry3/twitch-drops-stash/releases/tag/v1.0.3)** · [Что изменилось](https://github.com/kry3/twitch-drops-stash/releases/tag/v1.0.3) · [Частые вопросы](./FAQ.md) · [Сообщить об ошибке](https://github.com/kry3/twitch-drops-stash/issues/new?template=bug-report.yml) · [Предложить идею](https://github.com/kry3/twitch-drops-stash/issues/new?template=feature-request.yml)
+**[Скачать 1.1.0 для Windows x64](https://github.com/kry3/twitch-drops-stash/releases/tag/v1.1.0)** · [Что изменилось](https://github.com/kry3/twitch-drops-stash/releases/tag/v1.1.0) · [Частые вопросы](./FAQ.md) · [Сообщить об ошибке](https://github.com/kry3/twitch-drops-stash/issues/new?template=bug-report.yml) · [Предложить идею](https://github.com/kry3/twitch-drops-stash/issues/new?template=feature-request.yml)
 
-**Что нового в 1.0.3.** Исправление ошибок, найденных в 1.0.2 сразу после выпуска. Если после замены файла что-то пошло не так, помощник теперь возвращает прежнюю сборку, а не запускает недописанный файл: раньше в этот момент откат не выполнялся, и человек оставался без ответа и без программы. Если вернуть прежнюю сборку не удалось, он говорит об этом окном: что не удалось, где копия прежней сборки и что с ней сделать, ниже — пути к журналу и результату. Откат ждёт фактического выхода приложения и терпеливее относится к файлу, занятому антивирусом. Вход в другой аккаунт во время загрузки аватарки больше не записывает чужие cookies. Смена канала отменяет уже начатую загрузку обновления. Кнопка выгрузки наград отдаёт CSV, а не ошибку 500.
+**Что нового в 1.1.** Баллы канала теперь начисляются: приложение сообщает Twitch о просмотренной минуте так же, как страница канала, и обходится без плеера и видео — это подтверждено замером и суточным прогоном (баланс 7130 → 13690). Очередь игр переставляется мышкой, `Esc` отменяет перенос. После обновления экран «Что нового» показывает заметки установившегося выпуска, в том числе без сети. Настройки собраны в одну сетку в две колонки — карточки в строке одной высоты.
 
 ## Скриншоты
 
@@ -36,11 +36,11 @@
 
 ## Как это работает
 
-После входа приложение загружает доступные кампании, выбирает подходящую трансляцию по очереди игр и отслеживает прогресс по данным Twitch. Если эфир закончится, оно подберёт другой подходящий канал. Когда Twitch подтвердит условия, приложение заберёт награду. Баллы канала оно читает и сообщает Twitch о просмотренной минуте, но начисление баллов этим способом не подтверждено, а забор бонусов остаётся экспериментальным.
+После входа приложение загружает доступные кампании, выбирает подходящую трансляцию по очереди игр и отслеживает прогресс по данным Twitch. Если эфир закончится, оно подберёт другой подходящий канал. Когда Twitch подтвердит условия, приложение заберёт награду. Баллы канала оно начисляет: сообщает Twitch о просмотренной минуте так же, как страница канала, без плеера и видео — подтверждено замером и суточным прогоном. Забор бонусов остаётся экспериментальным.
 
 ## Первый запуск
 
-1. Скачайте [ZIP для Windows x64](https://github.com/kry3/twitch-drops-stash/releases/tag/v1.0.3) и распакуйте в отдельную папку с правом записи.
+1. Скачайте [ZIP для Windows x64](https://github.com/kry3/twitch-drops-stash/releases/tag/v1.1.0) и распакуйте в отдельную папку с правом записи.
 2. Запустите **Twitch Drops Stash.exe**. Нужен Microsoft Edge WebView2 Runtime (в Windows 11 он уже есть).
 3. Войдите в Twitch через браузер. Для кампаний с привязкой свяжите аккаунт Twitch с аккаунтом игры.
 
@@ -76,9 +76,9 @@ Windows запоминает предупреждение по метке «ск
 
 При ошибке откройте [GitHub Issue](https://github.com/kry3/twitch-drops-stash/issues) и укажите версию Windows, шаги воспроизведения и результат. В ZIP есть инструкция по сохранению диагностического отчёта — проверьте его содержимое перед публикацией.
 
-SHA-256 ZIP `15C31BDC9B7F8D7A1426634B3B5F126C40091E698A164099135DCB4790F0093C`
+SHA-256 ZIP `41F48079E670D19A6D3D28596051CF127A7B67858CB93C48824CD71172B190A0`
 
-Файл пересобран 13 ноября: сумма выше относится к нынешнему файлу выпуска. Архив, скачанный раньше, — другой.
+Размер архива — 23 240 040 байт.
 
 ---
 
@@ -86,9 +86,9 @@ SHA-256 ZIP `15C31BDC9B7F8D7A1426634B3B5F126C40091E698A164099135DCB4790F0093C`
 
 Twitch Drops Stash is a Windows app that finds Twitch Drops campaigns, tracks progress, and automatically claims eligible rewards. Updates come straight from GitHub Releases: the app checks for a new release, verifies its checksum, replaces itself, and rolls back if the new build does not start.
 
-**[Download 1.0.3 for Windows x64](https://github.com/kry3/twitch-drops-stash/releases/tag/v1.0.3)** · [Frequently asked questions](./FAQ.md) · [Report a bug](https://github.com/kry3/twitch-drops-stash/issues/new?template=bug-report.yml) · [Suggest an idea](https://github.com/kry3/twitch-drops-stash/issues/new?template=feature-request.yml)
+**[Download 1.1.0 for Windows x64](https://github.com/kry3/twitch-drops-stash/releases/tag/v1.1.0)** · [Frequently asked questions](./FAQ.md) · [Report a bug](https://github.com/kry3/twitch-drops-stash/issues/new?template=bug-report.yml) · [Suggest an idea](https://github.com/kry3/twitch-drops-stash/issues/new?template=feature-request.yml)
 
-**What's new in 1.0.3.** Fixes for bugs found in 1.0.2 right after its release. If anything goes wrong after the file has been replaced, the helper now restores the previous build instead of starting a half-written file: before, that path skipped the rollback and could leave you with no answer and no program. If even the previous build cannot be restored, it now says so in a window: what failed, where the copy is, and what to do with it, with the log and result paths below. The rollback waits for the app to actually exit and is more patient with a file held by antivirus. Signing into another account while the avatar was loading no longer stores the wrong cookies. Switching channels cancels an update download that has already started. The reward export button returns a CSV instead of a 500.
+**What's new in 1.1.** Channel points are now credited: the app reports the watched minute the way the channel page does and needs neither a player nor video — checked by a measurement and a 24-hour run (balance 7130 → 13690). The game queue is reordered with the mouse, `Esc` cancels the move. After an update the "What's new" screen shows the notes of the installed release, offline too. Settings are one two-column grid with equal-height cards.
 
 The overview shows the current reward, progress, and the game queue. Settings cover language, appearance, progress display, and tray behaviour. About holds the update channel and the version check.
 
@@ -103,7 +103,7 @@ The overview shows the current reward, progress, and the game queue. Settings co
 
 ### Getting started
 
-1. Download the [Windows x64 ZIP](https://github.com/kry3/twitch-drops-stash/releases/tag/v1.0.3) and extract it to a writable folder.
+1. Download the [Windows x64 ZIP](https://github.com/kry3/twitch-drops-stash/releases/tag/v1.1.0) and extract it to a writable folder.
 2. Run **Twitch Drops Stash.exe**. Microsoft Edge WebView2 Runtime is required (Windows 11 ships it).
 3. Sign in to Twitch in your browser. Link your Twitch and game accounts if the campaign requires it.
 
@@ -138,7 +138,7 @@ Before writing, check the [frequently asked questions](./FAQ.md): it covers "Unk
 
 For a bug, open a [GitHub issue](https://github.com/kry3/twitch-drops-stash/issues) with your Windows version, the steps to reproduce, and what happened. The ZIP explains how to save a diagnostic report — review it before sharing.
 
-SHA-256 ZIP `15C31BDC9B7F8D7A1426634B3B5F126C40091E698A164099135DCB4790F0093C`
+SHA-256 ZIP `41F48079E670D19A6D3D28596051CF127A7B67858CB93C48824CD71172B190A0`
 
 The file was rebuilt on 13 November: the sum above belongs to the current release file; an archive downloaded before that day is a different one.
 

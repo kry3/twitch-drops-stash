@@ -28,9 +28,19 @@ MIT. Здесь ответы на то, что спрашивают чаще в�
 загрузки занимает канал. Это единственный момент, когда приложение действительно забирает
 скорость.
 
-## Растут ли баллы канала
+## Почему не растут баллы канала
 
-С версии 1.1 — да. Приложение отправляет Twitch то же событие о просмотренной минуте, что и страница канала, поэтому баллы начисляются: за суточный прогон баланс вырос с 7130 до 13690. Плеер и видео для этого не нужны. Бонусы (кнопка «Забрать» в чате) забирать можно, но это экспериментальная часть.
+С 1.1 растут. Приложение отправляет Twitch то же событие «просмотрел минуту», что и
+страница канала, и Twitch его засчитывает — это проверено замером 07.12.2026: баланс
+канала 7080 → 7090 за пять минут, без видео и практически без трафика.
+
+Раньше в этом событии уходило тринадцать полей вместо четырёх. Twitch отвечал «принято»
+(204) и баллы не начислял — так прошло 373 принятые минуты подряд без единого балла.
+Лишние поля убраны, и начисление пошло.
+
+Баллы идут, пока приложение смотрит канал: во время сбора Drops или по настройке
+«Собирать баллы, когда нет Drops». Бонусы (кнопка «Забрать» в чате) забираются отдельно,
+той же настройкой.
 
 ## Шкала стоит, награда не идёт
 
@@ -162,7 +172,17 @@ is downloaded again.
 "I am watching". A few megabytes a day. The app measures it: the first-run introduction shows
 the figure for the current session.
 
-**Do channel points grow?** Since 1.1 they do. The app sends Twitch the same watched-minute event the channel page sends, so points are credited: over a 24-hour run the balance grew from 7130 to 13690. Neither a player nor video is needed. Claiming bonuses stays experimental.
+**Why do channel points not grow?** Since 1.1 they do. The app sends Twitch the same
+"watched a minute" event the channel page sends, and Twitch credits it — measured on
+07.12.2026: the channel balance went 7080 → 7090 in five minutes, with no video and almost
+no traffic.
+
+The event used to carry thirteen fields instead of four. Twitch answered "accepted" (204)
+and credited nothing — 373 accepted minutes produced not one point. The extra fields are
+gone and the points arrive.
+
+Points grow while the app watches a channel: during Drops mining or with the "Collect points
+when there are no Drops" setting. Claiming bonuses is a separate part of the same setting.
 
 **The bar is stuck.** Since 0.7.0 Beta 10 the status line says when Twitch last answered, and
 after 15 minutes of silence a note with Reconnect appears. After ten minutes without a

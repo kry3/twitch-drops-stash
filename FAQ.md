@@ -28,7 +28,7 @@ MIT. Здесь ответы на то, что спрашивают чаще в�
 загрузки занимает канал. Это единственный момент, когда приложение действительно забирает
 скорость.
 
-## Почему не растут баллы канала
+## Растут ли баллы канала
 
 С 1.1 растут. Приложение отправляет Twitch то же событие «просмотрел минуту», что и
 страница канала, и Twitch его засчитывает — это проверено замером 07.12.2026: баланс
@@ -172,7 +172,7 @@ is downloaded again.
 "I am watching". A few megabytes a day. The app measures it: the first-run introduction shows
 the figure for the current session.
 
-**Why do channel points not grow?** Since 1.1 they do. The app sends Twitch the same
+**Do channel points grow?** Since 1.1 they do. The app sends Twitch the same
 "watched a minute" event the channel page sends, and Twitch credits it — measured on
 07.12.2026: the channel balance went 7080 → 7090 in five minutes, with no video and almost
 no traffic.
